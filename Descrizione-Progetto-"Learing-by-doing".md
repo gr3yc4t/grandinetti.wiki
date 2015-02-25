@@ -1,0 +1,2 @@
+Questo progetto è nato grazie alla proposta che ci è stata fatta durante una conferenza con la Confidustria, dalla dott.ssa Alessandra Potenza. Questo progetto come possiamo dedurre dal titolo, "IMPARARE FACENDO"  e ha quindi come obiettivo la realizzazione di progetti insieme alle aziende del territorio.
+Tra le tematiche proposte abbiamo scelto la progettazione web delle mattonelle da realizzare con l'azienda GRANDINETTI S.R.L. di San severino Marche.
