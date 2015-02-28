@@ -1,10 +1,12 @@
                                           RUOLI
 Abbiamo formato un gruppo di lavoro con chi era interessato a cimentarsi in questo progetto e di conseguenza ci   siamo divisi i ruoli sui quali poi ogni persona andrà a lavorare.
 
-COLELLA MATTINA (Coordinatore)= 
+Colella Mattia (Coordinatore): e-mail:mattia.collela @divini.org
 
-MONTALTO ALESSANDRO E CINGOLANI ALESSANDRO(Programmazione)=
-
-NATALI GIACOMO E CONFORTI RICCARDO(Conversione)=
-
-PIERSIMONI ANDREA, TABORRO LUCA E VETERIKU ALESSANDRO (Documentazione)=
+Montalto Alessandro(Programmazione): email: alessandro.montalto@divi.org
+Cingolani Alessandro(Programmazione):email: alessandro.cingolani@divini.org
+Natali Giacomo(Conversione):email: gaicomo.natali.giacomo@divini.org
+Conforti Riccardo(Conversione): email: riccardo.conforti@dini.org
+Piersimoni Andrea(Documentazione): email: andrea.piesrimoni@divini.org
+Taborro Luca(Documentazione):email: luca.taborro@divini.org
+Veteriku Alessandro (Documentazione)= email: alessandro.veteriku@divini.org
