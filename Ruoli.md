@@ -9,7 +9,7 @@ Cingolani Alessandro(Programmazione):email: alessandro.cingolani@divini.org
 
 Natali Giacomo(Conversione):email: gaicomo.natali.giacomo@divini.org
 
-Conforti Riccardo(Conversione): email: riccardo.conforti@dini.org
+Conforti Riccardo(Conversione): email: riccardo.conforti@divini.org
 
 Piersimoni Andrea(Documentazione): email: andrea.piesrimoni@divini.org
 
