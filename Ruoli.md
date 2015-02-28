@@ -15,4 +15,4 @@ Piersimoni Andrea(Documentazione): email: andrea.piesrimoni@divini.org
 
 Taborro Luca(Documentazione):email: luca.taborro@divini.org
 
-Veteriku Alessandro (Documentazione)= email: alessandro.veteriku@divini.org
+Veteriku Alessandro (Documentazione)= email:alessandro.veteriku@divini.org
