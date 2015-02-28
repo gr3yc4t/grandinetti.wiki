@@ -1,7 +1,7 @@
                                           RUOLI
 Abbiamo formato un gruppo di lavoro con chi era interessato a cimentarsi in questo progetto e di conseguenza ci   siamo divisi i ruoli sui quali poi ogni persona andrà a lavorare.
 
-Colella Mattia (Coordinatore): e-mail:mattia.collela @divini.org
+Colella Mattia (Coordinatore): email: mattia.collela @divini.org
 
 Montalto Alessandro(Programmazione): email: alessandro.montalto@divi.org
 
