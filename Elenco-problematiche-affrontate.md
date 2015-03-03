@@ -7,9 +7,9 @@ Soluzione: salvataggio in formato svg da Illustrator o utilizzando convertitori 
 ***
 ### Trame
 
-Problema: visualizzazione non corretta sui vari browser (firefox e chrome colori freddi, internet explorer colori caldi)
+Problema: visualizzazione non corretta sui vari browser (Firefox e Chrome colori freddi, Internet Explorer colori caldi)
 
-Soluzione: salvataggio con Photoshop tramite opzione "Salva per web e dispositivi" scegliendo come formato in uscita jpg e come conversione in sRGB "RGB Internet standard (senza gestione del colore)
+Soluzione: salvataggio con Photoshop tramite opzione "Salva per web e dispositivi" scegliendo come formato in uscita jpg e come conversione in sRGB "RGB Internet standard (senza gestione del colore)"
 
 ![Differenze di colore](http://i.imgur.com/l6q6JzN.jpg)
 
