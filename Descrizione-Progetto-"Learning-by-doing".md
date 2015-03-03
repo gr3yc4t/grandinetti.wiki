@@ -1,0 +1,3 @@
+Questo progetto è nato grazie alla proposta che ci è stata fatta durante una conferenza con la Confindustria, condotta dalla dott.ssa Alessandra Potenza.
+Come possiamo dedurre dal titolo (letteralmente tradotto in "imparare facendo") l'obiettivo finale è quello della realizzazione di progetti di particolare utilità pratica grazie alla collaborazione con le aziende del territorio.
+Tra le tematiche proposte abbiamo scelto la creazione di un sito web per la personalizzazione interattiva  delle mattonelle, presentataci dall'azienda Grandinetti S.r.l. di San severino Marche.
