@@ -11,5 +11,5 @@ Problema: visualizzazione non corretta sui vari browser (Firefox e Chrome colori
 
 Soluzione: salvataggio con Photoshop tramite opzione "Salva per web e dispositivi" scegliendo come formato in uscita jpg e come conversione in sRGB "RGB Internet standard (senza gestione del colore)"
 
-![Differenze di colore](http://i.imgur.com/l6q6JzN.jpg)
+![Differenze di colore](http://i.imgur.com/3zuGU84.png)
 
