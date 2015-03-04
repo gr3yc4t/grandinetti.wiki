@@ -1,0 +1,1 @@
+Mattonella.php  è un pagina creata in linguaggio php che serve per fornire all'utente tutti i materiali che servono per la personalizzazione della mattonella. Ci permette quindi di connetterci ad un database dove sono contenuti tutti i modelli che sono disponibili per la personalizzazione e la relativa tavolozza dei colori consentiti per quello specifico disegno.
